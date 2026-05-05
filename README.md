@@ -1,6 +1,4 @@
-# test-gap
-
-The missing-test intelligence layer for humans and coding agents.
+![test-gap banner](assets/banner.png)
 
 `test-gap` is a local-first CLI and reusable agent skill that analyzes a codebase, identifies high-value missing or weak tests, ranks them by behavioral risk, generates concrete test-writing task packets, and verifies whether test-writing work reduced risk.
 
