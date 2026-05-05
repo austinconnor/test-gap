@@ -1,0 +1,11 @@
+{
+  "name": "ts-express-like",
+  "version": "0.1.0",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
+

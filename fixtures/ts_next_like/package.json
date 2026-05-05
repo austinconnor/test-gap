@@ -1,0 +1,11 @@
+{
+  "name": "ts-next-like",
+  "version": "0.1.0",
+  "scripts": {
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0"
+  }
+}
+
