@@ -1,0 +1,4 @@
+interface:
+  display_name: "test-gap"
+  short_description: "Find high-risk missing tests"
+  default_prompt: "Use $test-gap to find the highest-risk missing tests in this repo and produce an agent-ready test plan."

@@ -5,7 +5,9 @@ description: Use when adding tests, improving coverage, reviewing test quality, 
 
 # test-gap
 
-Use when adding tests, improving coverage, reviewing test quality, preparing agent test tasks, or reducing testing risk.
+Use when adding tests, improving coverage, finding missing tests, reviewing test quality, preparing agent test tasks, or reducing testing risk.
+
+Before starting, make sure the `test-gap` CLI is available. Prefer the repo-local executable if this repository is the current workspace. If the command is missing, run the project with its documented Python environment and use `python -m test_gap` or ask the user before installing packages globally.
 
 Workflow:
 
@@ -20,4 +22,11 @@ Workflow:
 9. Summarize tests added, behaviors covered, risk reduction, remaining gaps, and commands run.
 
 Rules: no shallow coverage farming, no meaningless snapshots, no import-only tests, avoid excessive mocking, prefer observable behavior and error paths, preserve existing style.
+
+Reference files:
+
+- `resources/test-writing-rubric.md` for good vs shallow tests.
+- `resources/risk-scoring.md` for interpreting score evidence.
+- `resources/cli-reference.md` for command options.
+- `resources/troubleshooting.md` for common setup failures.
 

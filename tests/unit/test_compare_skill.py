@@ -15,5 +15,6 @@ def test_compare_and_skill_export(tmp_path):
     skill = tmp_path / "skill"
     export_skill(skill)
     assert (skill / "SKILL.md").exists()
+    assert (skill / "agents" / "openai.yaml").exists()
     assert (skill / "resources" / "cli-reference.md").exists()
 

@@ -49,10 +49,28 @@ Markdown reports are designed for PRs and issue comments. JSON reports are schem
 
 ## Agent Skill Usage
 
-Export the skill:
+Install directly from this repository while developing:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\install-codex-skill.ps1 -Overwrite
+```
+
+Install from a checked-out copy without the helper:
+
+```powershell
+Copy-Item -Recurse -Force skill/test-gap "$env:USERPROFILE\.codex\skills\test-gap"
+```
+
+After installing the Python package, export the bundled skill:
 
 ```sh
 test-gap init-skill ~/.codex/skills/test-gap --agent codex
+```
+
+In Codex, you can also invoke the skill explicitly after restart:
+
+```text
+$test-gap find missing test areas
 ```
 
 The skill tells agents to run a before scan, choose the highest-risk feasible target, write behavior-focused tests, run validation, run an after scan, and compare risk.

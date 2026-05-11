@@ -41,5 +41,7 @@ Do not use it when the user already specified a tiny exact test edit, the task i
 - After scan: `test-gap scan . --out-dir reports/test-gap-after`
 - Compare: `test-gap compare reports/test-gap-before/test-gap.json reports/test-gap-after/test-gap.json`
 
+If the `test-gap` command is missing, prefer the repo-local executable if this repository is the current workspace. If needed, use the project's documented Python environment and run `python -m test_gap`, or ask before installing packages globally.
+
 Read `resources/test-writing-rubric.md`, `resources/risk-scoring.md`, `resources/examples.md`, `resources/cli-reference.md`, and `resources/troubleshooting.md` for details.
 
